@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column wrap;
+}
+
+.botao{
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.botao:hover{
+    cursor: pointer;
+    background-color: green;
+    transition: 0.5s;
+}
